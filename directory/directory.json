@@ -1462,6 +1462,19 @@
                     ]
                   },
                   {
+                    "name": "travel",
+                    "tooltip": "Travel reads",
+                    "node_type": "folder",
+                    "nodes": [
+                      {
+                        "name": "obvious_travel_advice",
+                        "tooltip": "43 short, practical travel tips, from mindset and packing to jet lag",
+                        "node_type": "hyperlink",
+                        "href": "https://dynomight.net/travel/"
+                      }
+                    ]
+                  },
+                  {
                     "name": "writing_by_hand",
                     "tooltip": "The benefits of handwriting, and some tips on how to get started with it.",
                     "node_type": "hyperlink",
