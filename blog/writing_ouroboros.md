@@ -1,6 +1,6 @@
 ---
 title: Ouroboros
-description: A short, satirical narritive relating to AI.
+description: No matter how many times we shoot ourselves in the foot, we still manage to perpetuate.
 layout: markdown.njk
 date: 2026-05-05
 ---
@@ -109,7 +109,7 @@ Jared
 
 Something big just happened over here, I think you should hear about this...
 
-A few years ago, the Canadian federal government approved a bill that would reduce the scope of business R&D tax exemptions. I don't know the exact details, but it seems that there are now some items that cannot be exempt when previously they were.
+A few years ago, the Canadian federal government approved a bill that would reduce the scope of business R&D tax deductions. I don't know the exact details, but it seems that there are now some items that cannot be deducted when previously they were permitted.
 
 I'm sure you're aware that most taxes nowadays are communicated agent-to-agent through AccountAnt's enterprise fine-tuned models for each country. When the country publishes updates to taxation legislation, AccountAnt will fine-tune the model to the new requirements and push updates to everyone's clients. However, this time it seems that there was an issue with their updates to these R&D tax codes. Millions of people woke up today to the federal law enforcement's agentic messaging system saying that they have an arrest warrant for tax evasion or have been subpoenaed. I (obviously) was not one of these people, and the Canadian government has told everyone to ignore the message until they sort this mess out. As usual, I got curious...
 
