@@ -18,6 +18,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("media");
   eleventyConfig.addPassthroughCopy("favicon.png");
   eleventyConfig.addPassthroughCopy("robots.txt");
+  // IndexNow ownership key: served at /<key>.txt, content is the key itself.
+  eleventyConfig.addPassthroughCopy("8f437d0722fee333fc946330e29ba8bd.txt");
   // Not served as an asset — Workers parses it and applies the rules.
   eleventyConfig.addPassthroughCopy("_redirects");
   eleventyConfig.addPassthroughCopy("_headers");
