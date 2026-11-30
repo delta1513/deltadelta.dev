@@ -9,6 +9,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("AGENTS.md");
   eleventyConfig.ignores.add("CLAUDE.md");
   eleventyConfig.ignores.add(".claude");
+  // Archived posts: kept in git but not built or served.
+  eleventyConfig.ignores.add("archive/**");
 
   // Static files. nginx used to serve the repo root directly, so these never
   // needed copying; Cloudflare only serves what lands in dist/.
