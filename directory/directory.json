@@ -499,6 +499,12 @@
                         "tooltip": "Search and browse Unicode code points",
                         "node_type": "hyperlink",
                         "href": "https://codepoints.net/"
+                      },
+                      {
+                        "name": "github_gitignore",
+                        "tooltip": "The official collection of gitignore templates from github",
+                        "node_type": "hyperlink",
+                        "href": "https://github.com/github/gitignore"
                       }
                     ]
                   },
