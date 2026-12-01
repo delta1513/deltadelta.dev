@@ -812,6 +812,25 @@
                 ]
               },
               {
+                "name": "code_generators",
+                "tooltip": "Generate barcodes, QR codes and other machine-readable codes",
+                "node_type": "folder",
+                "nodes": [
+                  {
+                    "name": "libre_barcode",
+                    "tooltip": "Open-source barcode fonts that turn text into scannable barcodes",
+                    "node_type": "hyperlink",
+                    "href": "https://graphicore.github.io/librebarcode/"
+                  },
+                  {
+                    "name": "auri_qr_generator",
+                    "tooltip": "A QR code generator",
+                    "node_type": "hyperlink",
+                    "href": "https://www.aurailus.com/projects/qr"
+                  }
+                ]
+              },
+              {
                 "name": "email2sms",
                 "tooltip": "Learn how to send SMS via email",
                 "node_type": "hyperlink",
