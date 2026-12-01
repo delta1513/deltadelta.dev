@@ -980,6 +980,31 @@
                 ]
               },
               {
+                "name": "fonts",
+                "tooltip": "Typefaces designed with a particular purpose",
+                "node_type": "folder",
+                "nodes": [
+                  {
+                    "name": "opendyslexic",
+                    "tooltip": "Open-source typeface designed to help with the readability issues caused by dyslexia",
+                    "node_type": "hyperlink",
+                    "href": "https://opendyslexic.org/"
+                  },
+                  {
+                    "name": "lexend",
+                    "tooltip": "Variable font designed to improve reading fluency",
+                    "node_type": "hyperlink",
+                    "href": "https://www.lexend.com/"
+                  },
+                  {
+                    "name": "atkinson_hyperlegible",
+                    "tooltip": "Braille Institute's free font made for low-vision readers, with unambiguous letterforms",
+                    "node_type": "hyperlink",
+                    "href": "https://www.brailleinstitute.org/freefont/"
+                  }
+                ]
+              },
+              {
                 "name": "fileverse",
                 "tooltip": "Open-source, decentralized workspace for docs, sheets, and file sharing (E2E encrypted)",
                 "node_type": "hyperlink",
