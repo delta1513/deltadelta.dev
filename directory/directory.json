@@ -1638,7 +1638,7 @@
                 ]
               },
               {
-                "name": "scientific_papers",
+                "name": "scientific_articles",
                 "tooltip": "Any scientific papers that I've read and think are really cool.",
                 "node_type": "folder",
                 "nodes": [
@@ -1697,6 +1697,19 @@
                         "tooltip": "The difference in brain activation regions in writing vs typing",
                         "node_type": "hyperlink",
                         "href": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1219945/full"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "philosophy",
+                    "tooltip": "Philosophy articles",
+                    "node_type": "folder",
+                    "nodes": [
+                      {
+                        "name": "quanta_platonic_space",
+                        "tooltip": "The 'Platonic space hypothesis' - a theory that behavior in novel life forms and agentic systems emerges from beyond the physical world",
+                        "node_type": "hyperlink",
+                        "href": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
                       }
                     ]
                   }
