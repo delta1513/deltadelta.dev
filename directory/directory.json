@@ -1300,8 +1300,8 @@
                 "href": "https://www.ck12.org/"
               },
               {
-                "name": "dragdropmath",
-                "tooltip": "A drag-and-drop math tool",
+                "name": "drag_and_drop_math",
+                "tooltip": "learn algebra visually",
                 "node_type": "hyperlink",
                 "href": "https://dragdropmath.com/"
               },
