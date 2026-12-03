@@ -1634,6 +1634,12 @@
                     "tooltip": "",
                     "node_type": "hyperlink",
                     "href": "https://jacobfilipp.com/felix/"
+                  },
+                  {
+                    "name": "ai_killchain_airwars",
+                    "tooltip": "A hypothetical AI-driven war scenario",
+                    "node_type": "hyperlink",
+                    "href": "https://ai-killchain.airwars.org/"
                   }
                 ]
               },
