@@ -1300,6 +1300,12 @@
                 "href": "https://www.ck12.org/"
               },
               {
+                "name": "dragdropmath",
+                "tooltip": "A drag-and-drop math tool",
+                "node_type": "hyperlink",
+                "href": "https://dragdropmath.com/"
+              },
+              {
                 "name": "khan_academy",
                 "tooltip": "Free courses and lessons on a huge range of subjects",
                 "node_type": "hyperlink",
