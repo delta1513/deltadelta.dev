@@ -1760,6 +1760,40 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "real_places",
+            "tooltip": "Physical places worth visiting, organised by country, state and region",
+            "node_type": "folder",
+            "nodes": [
+              {
+                "name": "canada",
+                "tooltip": "",
+                "node_type": "folder",
+                "nodes": [
+                  {
+                    "name": "british_columbia",
+                    "tooltip": "",
+                    "node_type": "folder",
+                    "nodes": [
+                      {
+                        "name": "victoria",
+                        "tooltip": "",
+                        "node_type": "folder",
+                        "nodes": [
+                          {
+                            "name": "ag_coffee",
+                            "tooltip": "A mobile coffee cart and caterer serving espresso and specialty drinks around Victoria, including the Moss St Farmers Market",
+                            "node_type": "hyperlink",
+                            "href": "https://agcoffee.ca/"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
