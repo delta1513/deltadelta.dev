@@ -51,3 +51,10 @@ Things I want to study, learn, or practice more of.
 - Get fit enough to run the tc10k without stopping
 - Visit Quebec, Newfoundland, Ontario and Northwest Territories
 - Get Back into Kung Fu
+
+
+# This website (my to-do list I guess...)
+
+- Implement new, highly-readable font
+- Marquee at the top
+- Add a post to the awesome things to try - Bags from old clothes
