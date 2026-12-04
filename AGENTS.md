@@ -26,6 +26,7 @@ build — there is no CSS step and no post-processing.
 | `directory/index.njk` + `directory/directory.json` | `/` | The directory-tree homepage. Recursive Nunjucks macro renders the JSON; icons in `directory/icons/` (Windows XP set). Uses an explicit `permalink: /index.html`. |
 | `directory/llms.njk` | `/llms.txt` | [llms.txt](https://llmstxt.org) for AI agents, generated from the same `directory.json` (site pages first, external links under `## Optional`). The intro blurb is the `description` key in `directory.json`. |
 | `blog/*.md` | `/blog/<slug>/` | Blog posts. Use the `_includes/markdown.njk` layout (a minimal themed markdown renderer). |
+| `awesome_things_to_try/*.md` | `/awesome_things_to_try/<slug>/` | Written posts for the `awesome_things_to_try` project (see below). Same `markdown.njk` layout as blog posts. |
 | `about.md` | `/about/` | The about page. |
 | `badges/ai-transparency.njk` | `/writing/badges/ai-transparency/` | Badge embedded by an external service. **This URL must never change** — it is pinned with an explicit `permalink` and is the reason there is no blanket `/writing/*` redirect. |
 | `404.md` | `/404.html` | Served for unknown URLs via `not_found_handling` in `wrangler.jsonc`. |
@@ -82,6 +83,16 @@ Folders nest arbitrarily deep — the template renders them recursively.
 display order. No template changes are needed to add/move/remove entries.
 
 Node ordering within a folder: All folders should be at the top and all other sibling nodes should be below all folders (like how a modern file explorer works)
+
+## awesome_things_to_try
+
+A top-level folder in the directory (placed before `webring`, outside `web_directory`)
+in the spirit of the GitHub "awesome" lists (awesome-selfhosted etc.): a curated
+collection of things to do with spare time or when looking for a new hobby. It mixes
+external links and written posts. Posts live in `awesome_things_to_try/*.md`, next to
+`blog/`. Subfolders group entries by kind, e.g. `online` for things doable entirely
+online with no physical items or presence. `what_is_this` is the project's intro post
+and is kept as the **last** item in the folder.
 
 ## Cloudflare
 

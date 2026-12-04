@@ -1811,6 +1811,38 @@
         ]
       },
       {
+        "name": "awesome_things_to_try",
+        "tooltip": "A collection of things to do with spare time or when picking up a new hobby",
+        "node_type": "folder",
+        "nodes": [
+          {
+            "name": "online",
+            "tooltip": "Things you can do entirely online, with no physical items or presence needed",
+            "node_type": "folder",
+            "nodes": [
+              {
+                "name": "proofread_wikisource",
+                "tooltip": "Help digitise public-domain books by proofreading scanned pages",
+                "node_type": "hyperlink",
+                "href": "https://en.wikisource.org/wiki/Help:Beginner's_guide_to_proofreading"
+              },
+              {
+                "name": "classify_images_for_science",
+                "tooltip": "Volunteer to help researchers by classifying images and data on Zooniverse",
+                "node_type": "hyperlink",
+                "href": "https://www.zooniverse.org/"
+              }
+            ]
+          },
+          {
+            "name": "what_is_this",
+            "tooltip": "About this collection",
+            "node_type": "file",
+            "href": "/awesome_things_to_try/what_is_this/"
+          }
+        ]
+      },
+      {
         "name": "webring",
         "tooltip": "If you came here via a webring, expand me!",
         "node_type": "folder",
