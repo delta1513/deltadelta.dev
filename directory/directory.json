@@ -881,6 +881,25 @@
             ]
           },
           {
+            "name": "saas",
+            "tooltip": "Hosted services and tools for builders",
+            "node_type": "folder",
+            "nodes": [
+              {
+                "name": "foundermail",
+                "tooltip": "Free business email on your own domain, with SMTP/IMAP, a REST API and an MCP server",
+                "node_type": "hyperlink",
+                "href": "https://foundermail.mx/"
+              },
+              {
+                "name": "vast_ai",
+                "tooltip": "GPU cloud marketplace for renting compute",
+                "node_type": "hyperlink",
+                "href": "https://vast.ai/"
+              }
+            ]
+          },
+          {
             "name": "projects",
             "tooltip": "Interesting things people have built",
             "node_type": "folder",
@@ -980,25 +999,6 @@
                 ]
               },
               {
-                "name": "saas",
-                "tooltip": "Hosted services and tools for builders",
-                "node_type": "folder",
-                "nodes": [
-                  {
-                    "name": "foundermail",
-                    "tooltip": "Free business email on your own domain, with SMTP/IMAP, a REST API and an MCP server",
-                    "node_type": "hyperlink",
-                    "href": "https://foundermail.mx/"
-                  },
-                  {
-                    "name": "vast_ai",
-                    "tooltip": "GPU cloud marketplace for renting compute",
-                    "node_type": "hyperlink",
-                    "href": "https://vast.ai/"
-                  }
-                ]
-              },
-              {
                 "name": "fonts",
                 "tooltip": "Typefaces designed with a particular purpose",
                 "node_type": "folder",
@@ -1020,6 +1020,37 @@
                     "tooltip": "Braille Institute's free font made for low-vision readers, with unambiguous letterforms",
                     "node_type": "hyperlink",
                     "href": "https://www.brailleinstitute.org/freefont/"
+                  }
+                ]
+              },
+              {
+                "name": "software",
+                "tooltip": "Software tools and projects worth knowing about",
+                "node_type": "folder",
+                "nodes": [
+                  {
+                    "name": "p5js",
+                    "tooltip": "Great for coding-art",
+                    "node_type": "hyperlink",
+                    "href": "https://p5js.org/"
+                  },
+                  {
+                    "name": "openscad",
+                    "tooltip": "The programmer's solid 3D CAD modeller",
+                    "node_type": "hyperlink",
+                    "href": "https://openscad.org/"
+                  },
+                  {
+                    "name": "eleventy",
+                    "tooltip": "They had me with the opossum! I use this to generate my blog pages",
+                    "node_type": "hyperlink",
+                    "href": "https://www.11ty.dev/"
+                  },
+                  {
+                    "name": "awesome_selfhosted",
+                    "tooltip": "Awesome list of awesome stuff you can self-host",
+                    "node_type": "hyperlink",
+                    "href": "https://github.com/awesome-selfhosted/awesome-selfhosted"
                   }
                 ]
               },
@@ -1054,34 +1085,10 @@
                 "href": "https://chatjimmy.ai/"
               },
               {
-                "name": "p5js",
-                "tooltip": "Great for coding-art",
-                "node_type": "hyperlink",
-                "href": "https://p5js.org/"
-              },
-              {
-                "name": "openscad",
-                "tooltip": "The programmer's solid 3D CAD modeller",
-                "node_type": "hyperlink",
-                "href": "https://openscad.org/"
-              },
-              {
-                "name": "eleventy",
-                "tooltip": "They had me with the opossum! I use this to generate my blog pages",
-                "node_type": "hyperlink",
-                "href": "https://www.11ty.dev/"
-              },
-              {
                 "name": "academic_torrents",
                 "tooltip": "Datasets, courses, papers and information freely available p2p using bittorrent",
                 "node_type": "hyperlink",
                 "href": "https://academictorrents.com/"
-              },
-              {
-                "name": "awesome_selfhosted",
-                "tooltip": "Awesome list of awesome stuff you can self-host",
-                "node_type": "hyperlink",
-                "href": "https://github.com/awesome-selfhosted/awesome-selfhosted"
               },
               {
                 "name": "opentools_studio",
