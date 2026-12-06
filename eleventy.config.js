@@ -16,6 +16,8 @@ module.exports = function (eleventyConfig) {
   // needed copying; Cloudflare only serves what lands in dist/.
   eleventyConfig.addPassthroughCopy("directory/icons");
   eleventyConfig.addPassthroughCopy("media");
+  // Self-hosted Atkinson Hyperlegible (SIL OFL) used by markdown.njk.
+  eleventyConfig.addPassthroughCopy("fonts");
   eleventyConfig.addPassthroughCopy("favicon.png");
   eleventyConfig.addPassthroughCopy("robots.txt");
   // IndexNow ownership key: served at /<key>.txt, content is the key itself.

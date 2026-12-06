@@ -6,6 +6,35 @@
   <title>{{ title }}</title>
   <link rel="icon" href="/favicon.png" type="image/png">
   <style>
+    @font-face {
+      font-family: "Atkinson Hyperlegible";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url("/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Atkinson Hyperlegible";
+      font-style: italic;
+      font-weight: 400;
+      font-display: swap;
+      src: url("/fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Atkinson Hyperlegible";
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url("/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Atkinson Hyperlegible";
+      font-style: italic;
+      font-weight: 700;
+      font-display: swap;
+      src: url("/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2");
+    }
+
     :root {
       --bg: #fbfbf9;          /* near-white */
       --fg: #4a4a48;          /* de-saturated black/grey */
@@ -19,7 +48,7 @@
     body {
       background: var(--bg);
       color: var(--fg);
-      font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+      font-family: "Atkinson Hyperlegible", ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
       font-size: 15px;
       line-height: 1.7;
       margin: 0;
@@ -64,6 +93,7 @@
     .home-link:visited,
     .home-link:active { display: block; max-width: 760px; margin: 1rem auto; color: var(--fg); font-weight: bold; text-decoration: underline; }
 
+    code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace; }
     code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 2px; font-size: 0.9em; }
     pre { background: var(--code-bg); padding: 1rem; overflow-x: auto; border: 1px solid var(--line); }
     pre code { background: none; padding: 0; font-size: 0.85em; }
