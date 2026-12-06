@@ -1816,6 +1816,19 @@
         "node_type": "folder",
         "nodes": [
           {
+            "name": "art_and_craft",
+            "tooltip": "Things to make with your hands",
+            "node_type": "folder",
+            "nodes": [
+              {
+                "name": "make_a_bag_from_old_clothes",
+                "tooltip": "A sturdy tote bag made from old clothes",
+                "node_type": "file",
+                "href": "/awesome_things_to_try/make_a_bag_from_old_clothes/"
+              }
+            ]
+          },
+          {
             "name": "online",
             "tooltip": "Things you can do entirely online, with no physical items or presence needed",
             "node_type": "folder",
