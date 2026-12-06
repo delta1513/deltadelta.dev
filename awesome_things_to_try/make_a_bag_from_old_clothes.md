@@ -7,7 +7,7 @@ date: 2026-12-06
 
 A family member of someone I know is a fairly avid hobbyist who loves making things. 
 
-Said someone I know has a bag which I thought looked very interesting:
+That family member had made a bag and gave it to said someone. The bag looked very interesting:
 
 ![](/media/bag_from_old_clothes_1.jpg)
 
