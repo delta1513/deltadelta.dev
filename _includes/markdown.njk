@@ -61,11 +61,13 @@
       --code-bg: #262624;
       --hover: #7fa7ff;      /* lighter blue, readable on dark */
     }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; max-width: 760px; margin: 1rem auto; }
+    .top-bar .home-link { margin: 0; }
     .theme-toggle {
-      position: fixed; top: 0.75rem; right: 0.75rem;
-      background: none; border: 2px solid var(--border); color: var(--fg);
-      font-size: 1.1rem; line-height: 1; padding: 0.3rem 0.45rem; cursor: pointer;
+      background: none; border: none; color: var(--fg);
+      padding: 0; cursor: pointer; display: flex;
     }
+    .theme-toggle svg { width: 22px; height: 22px; display: block; }
     .theme-toggle .moon, [data-theme="dark"] .theme-toggle .sun { display: none; }
     [data-theme="dark"] .theme-toggle .moon { display: inline; }
     * { box-sizing: border-box; }
@@ -127,11 +129,21 @@
   </style>
 </head>
 <body id="top">
-  <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"
-    onclick="var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; localStorage.setItem('theme', t);">
-    <span class="sun">&#9788;</span><span class="moon">&#9790;</span>
-  </button>
-  <a class="home-link" href="/">&larr; Home</a>
+  <nav class="top-bar">
+    <a class="home-link" href="/">&larr; Home</a>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"
+      onclick="var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; localStorage.setItem('theme', t);">
+      <svg class="sun" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.6" stroke="none"/>
+        <g stroke-width="2.6">
+          <path d="M12 2.6v1.6M12 19.8v1.6M2.6 12h1.6M19.8 12h1.6M5.4 5.4l1.1 1.1M17.5 17.5l1.1 1.1M5.4 18.6l1.1-1.1M17.5 6.5l1.1-1.1"/>
+        </g>
+      </svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+        <path d="M19.6 14.6A7.8 7.8 0 0 1 9.4 4.4a8 8 0 1 0 10.2 10.2z"/>
+      </svg>
+    </button>
+  </nav>
   <header class="post-head">
     <h1 style="font-size: 2.75em;text-decoration: underline;">{{ title }}</h1>
     {# description intentionally not rendered (temporarily); it stays in front matter #}
