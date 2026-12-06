@@ -11,28 +11,6 @@ This is my personal recipe book!
 
 Here you'll find some cooking tips and explanations that I've learned throughout the years, and also a list of recipes that I like and wish to preserve.
 
----
-
-## Contents
-
-**[Cooking Tips](#cooking-tips)**
-- [Working with Ingredients](#working-with-ingredients)
-  - [Self-raising flour](#self-raising-flour)
-  - [Melting butter](#melting-butter)
-- [Utencils](#utencils)
-  - [Spatula](#spatula)
-- [Appliances](#appliances)
-  - [Pre-heating your oven](#pre-heating-your-oven)
-
-**Recipes**
-- [Minnestra](#minnestra)
-- [Milo Cake](#milo-cake)
-- [Snowballs](#snowballs)
-- [Apple Crumble](#apple-crumble)
-- [Coconut Brown Rice Pudding](#coconut-brown-rice-pudding)
-
----
-
 # Cooking Tips
 
 ## Working with Ingredients
