@@ -1558,6 +1558,12 @@
                         "tooltip": "AI makes it easy to deploy and manage self-hosted software nowadays.",
                         "node_type": "hyperlink",
                         "href": "https://janlukas.blog/posts/ai-self-hosting"
+                      },
+                      {
+                        "name": "llm_ui_smells",
+                        "tooltip": "A guide to the telltale signs of LLM-generated UI slop and how to avoid them",
+                        "node_type": "hyperlink",
+                        "href": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
                       }
                     ]
                   },
