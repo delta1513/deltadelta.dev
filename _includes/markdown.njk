@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }}</title>
   <link rel="icon" href="/favicon.png" type="image/png">
+  <script>
+    /* apply saved/system theme before paint to avoid a flash */
+    (function () {
+      var t = localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
   <style>
     @font-face {
       font-family: "Atkinson Hyperlegible";
@@ -44,6 +52,22 @@
       --code-bg: #efeee9;     /* code background */
       --hover: #0000ee;       /* traditional hyperlink blue */
     }
+    [data-theme="dark"] {
+      --bg: #1b1b1a;
+      --fg: #cfcdc6;
+      --muted: #8f8c84;
+      --border: #cfcdc6;
+      --line: #3a3935;
+      --code-bg: #262624;
+      --hover: #7fa7ff;      /* lighter blue, readable on dark */
+    }
+    .theme-toggle {
+      position: fixed; top: 0.75rem; right: 0.75rem;
+      background: none; border: 2px solid var(--border); color: var(--fg);
+      font-size: 1.1rem; line-height: 1; padding: 0.3rem 0.45rem; cursor: pointer;
+    }
+    .theme-toggle .moon, [data-theme="dark"] .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: inline; }
     * { box-sizing: border-box; }
     body {
       background: var(--bg);
@@ -103,6 +127,10 @@
   </style>
 </head>
 <body id="top">
+  <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"
+    onclick="var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; localStorage.setItem('theme', t);">
+    <span class="sun">&#9788;</span><span class="moon">&#9790;</span>
+  </button>
   <a class="home-link" href="/">&larr; Home</a>
   <header class="post-head">
     <h1 style="font-size: 2.75em;text-decoration: underline;">{{ title }}</h1>
