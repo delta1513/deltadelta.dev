@@ -13,6 +13,26 @@ Here you'll find some cooking tips and explanations that I've learned throughout
 
 ---
 
+## Contents
+
+**Cooking Tips**
+- Working with Ingredients
+  - Self-raising flour
+  - Melting butter
+- Utencils
+  - Spatula
+- Appliances
+  - Pre-heating your oven
+
+**Recipes**
+- Minnestra
+- Milo Cake
+- Snowballs
+- Apple Crumble
+- Coconut Brown Rice Pudding
+
+---
+
 # Cooking Tips
 
 ## Working with Ingredients
