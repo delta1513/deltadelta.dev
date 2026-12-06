@@ -15,21 +15,21 @@ Here you'll find some cooking tips and explanations that I've learned throughout
 
 ## Contents
 
-**Cooking Tips**
-- Working with Ingredients
-  - Self-raising flour
-  - Melting butter
-- Utencils
-  - Spatula
-- Appliances
-  - Pre-heating your oven
+**[Cooking Tips](#cooking-tips)**
+- [Working with Ingredients](#working-with-ingredients)
+  - [Self-raising flour](#self-raising-flour)
+  - [Melting butter](#melting-butter)
+- [Utencils](#utencils)
+  - [Spatula](#spatula)
+- [Appliances](#appliances)
+  - [Pre-heating your oven](#pre-heating-your-oven)
 
 **Recipes**
-- Minnestra
-- Milo Cake
-- Snowballs
-- Apple Crumble
-- Coconut Brown Rice Pudding
+- [Minnestra](#minnestra)
+- [Milo Cake](#milo-cake)
+- [Snowballs](#snowballs)
+- [Apple Crumble](#apple-crumble)
+- [Coconut Brown Rice Pudding](#coconut-brown-rice-pudding)
 
 ---
 

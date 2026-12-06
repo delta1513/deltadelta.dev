@@ -4,6 +4,23 @@ module.exports = function (eleventyConfig) {
     return new Date(date).toLocaleDateString('en-AU', { year: 'numeric', month: 'long' });
   });
 
+  // Give every markdown heading an id (e.g. "Melting butter" -> #melting-butter)
+  // so posts can link to their own sections.
+  eleventyConfig.amendLibrary("md", (md) => {
+    md.core.ruler.push("heading_ids", (state) => {
+      const used = new Set();
+      state.tokens.forEach((t, i) => {
+        if (t.type !== "heading_open" || t.attrGet("id")) return;
+        const text = state.tokens[i + 1].content;
+        const base = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section";
+        let id = base, n = 2;
+        while (used.has(id)) id = `${base}-${n++}`;
+        used.add(id);
+        t.attrSet("id", id);
+      });
+    });
+  });
+
   // input is "." so repo docs would otherwise be built as pages.
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("AGENTS.md");
