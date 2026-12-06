@@ -114,10 +114,13 @@
 
     hr { border: none; border-top: 1px solid var(--line); margin: 2rem 0; }
 
+    .home-link { display: block; max-width: 760px; margin: 1rem auto; }
+    /* states only restyle colour; repeating layout here would override
+       .top-bar .home-link's margin and centre the link in the flex bar */
     .home-link,
     .home-link:hover,
     .home-link:visited,
-    .home-link:active { display: block; max-width: 760px; margin: 1rem auto; color: var(--fg); font-weight: bold; text-decoration: underline; }
+    .home-link:active { color: var(--fg); font-weight: bold; text-decoration: underline; }
 
     code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace; }
     code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 2px; font-size: 0.9em; }
