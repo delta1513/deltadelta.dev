@@ -9,7 +9,7 @@ date: 2026-08-13
 
 This is my personal recipe book!
 
-Here you'll find some cooking tips and explanations that I've learned throughout the years, and also a list of recipes that I like and wish to preserve.
+Here I write down the recipes that I make most frequently so that I can remember them along with some cooking tips. 
 
 # Cooking Tips
 
@@ -32,14 +32,32 @@ If you were to try and melt a whole stick of butter, it would likely explode bec
 
 In order to reduce the possibility of this, you can dice the butter into smaller pieces. Smaller pieces means less mass, and less mass means less energy required to melt completely compared with a full stick. The faster it melts before the water inside reaches boiling point, the less likely you are to have a massive explosion - since the butter would be softer at this point compared to a full stick, hence there's less energy required for the water vapour to escape the butter solids, and hence there's evaporation rather than an explosion.
 
+### Cutting an onion
+
+Here's how I cut an onion, and why.
+
+1. Peel off any loose layers or roots (this reduces the likelihood of small indigestible bits from entering the meal).
+2. Laying the onion on its side, cut the top off the side opposite to the roots (apparently cutting off the side with the roots will release more sulfur and cause irritation much faster).
+3. Resting the onion on the new flat side, slice it in half from the top (yes, cut through the roots, but do not cut them off).
+4. Peel the outer layers off each half until you get to the flesh (unless you [find the rind palatable](https://www.youtube.com/watch?v=hmPVCKnkKWA)).
+5. Lay each onion flat on the side that was most recently cut.
+
+Now here's where you have a few options:
+- For long onion slices, you can begin slicing as usual until you get close to the roots (discard the crown).
+- For diced onion, continue on...
+
+6. Get a knife and cut a series of lines into the onion. Each line should start at about 3/4 of the way up the onion and end at the opposite end to the roots.
+7. Cut these lines from one end to the other. The closer the lines are to each other, the finer the dices will be cut.
+8. Slice like you would usually and you will find that the lines you cut will have separated each layer into a series of bits, and in the end, you get a finely diced onion.
+
 ## Utencils
 
 Some tools in your drawer or at the store can look quite funky, but they all were created with a specific purpose in mind.
 
-### Spatula
+### Baking Spatula
 
-A spatula should not be used for mixing! It is a tool used for scraping.
-For example, if you have just poured a cake mix into a tin, surely there is some remaining in the bowl you used to mix it. To get all of that stuff out of the bowl so that it does not go to waste, you should use a spatula.
+A baking spatula should not be used for mixing! It is a tool used for scraping.
+For example, if you have just poured a cake mix into a tin, surely there is some remaining in the bowl you used to mix it. To get all of that stuff out of the bowl so that it does not go to waste, you should use a baking spatula.
 
 ## Appliances
 
@@ -58,7 +76,7 @@ What I'm also saying here is the light on your oven that tells you when it's hea
 Minnestra is a dish my Nonna likes to make. It is basically just boiled leafy vegetables.
 
 Ingredients:
-- Bok Choy, spinach, or other leafy greens that are not watery, and are either neutral or bitter in flavour.
+- Bok Choy, spinach, or other leafy greens that are either neutral or bitter in flavour.
 - Lots of olive oil
 - About a 1/2 to 1 cup of water
 - 1 can of cannelini beans
@@ -168,3 +186,30 @@ Steps:
 7. Wait until most of the milk is absorbed (there should still be a thin layer of milk over the top of it all), and then try eating some of the rice to see if it is ready.
 8. Add your toppings.
 9. You can eat this warm, or refridgerate and let it become a nice gooey dessert!
+
+# Roti Bread
+
+This is nothing fancy, just some simple Roti bread.
+
+To make 8 slices of roti, prepare these ingredients:
+- 175ml of hot water
+- 2 cups of whole wheat flour (but keep the bag out, you'll need a few extra pinches)
+- 1/2 cup of salted butter (plus some extra melted butter to lubricate the bread in the pan)
+- Salt to taste (I like 1 + 1/2 teaspoons)
+
+Steps:
+1. Set the kettle to boil.
+2. Melt the butter.
+3. Prepare a bowl with 2 cups of the whole wheat flour.
+4. Add the salt, then whisk to ensure it is mixed-in evenly.
+5. Measure-up the water, then pour it in alongside the butter.
+6. Mix with a wooden spoon (unless you can stand the heat)
+7. Once it is mixed well and has cooled off, dust your hands with a bit of flour, then begin kneading it until it's fairly well-formed (no longer than a minute or 2).
+8. Dust your work-station with some flour and place the dough onto it.
+9. Cut the dough into 8 pieces.
+10. Working with one piece at a time, flatten the piece until it becomes a few millimeters thick (it should be a little larger than the palm of your hand).
+11. Prepare some melted butter or other oil, and have a brush handy.
+12. Add a small amount of butter to a medium-heat saucepan.
+13. Once the saucepan is very hot, lay a slice of roti on it, then parsimoniously coat the top of it with butter/oil.
+14. After the bottom starts to brown slightly, flip the slice and cook the other side until it browns in a similar fashion.
+
