@@ -206,7 +206,12 @@ permalink: /index.html
     var toggle = document.getElementById('toggle');
     toggle.addEventListener('click', function () {
       var expand = toggle.getAttribute('data-expanded') !== 'true';
-      document.querySelectorAll('#tree details.folder').forEach(function (d) { d.open = expand; });
+      /* collapse children before parents (reverse document order): WebKit
+         skips layout inside a closed <details>, so a folder closed after its
+         parent keeps its stale expanded height when the parent reopens */
+      var folders = Array.from(document.querySelectorAll('#tree details.folder'));
+      if (!expand) folders.reverse();
+      folders.forEach(function (d) { d.open = expand; });
       toggle.setAttribute('data-expanded', String(expand));
       toggle.setAttribute('aria-label', expand ? 'collapse all' : 'expand all');
       toggle.title = expand ? 'collapse all' : 'expand all';
