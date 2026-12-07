@@ -42,23 +42,30 @@
       src: url("/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2");
     }
 
+    /* e-reader palette: exactly four greys (paper, light, mid, ink) + one muted blue */
     :root {
-      --bg: #fbfbf9;          /* near-white */
-      --fg: #4a4a48;          /* de-saturated black/grey */
-      --muted: #8a8780;       /* subtitles, captions */
-      --border: #000000;      /* solid black window border */
-      --line: #d8d4ca;        /* rules, code bg edges */
-      --code-bg: #efeee9;     /* code background */
-      --hover: #0000ee;       /* traditional hyperlink blue */
+      --bg: #e9e8e4;          /* paper: matte, unlit e-reader grey */
+      --fg: #1f1f1f;          /* ink: body text, borders */
+      --muted: #6e6d69;       /* mid: subtitles, captions */
+      --border: var(--fg);
+      --line: #cfceca;        /* light: rules, code bg */
+      --code-bg: var(--line);
+      --hover: #2a4a8c;       /* muted ink-blue links */
+      --grain-opacity: 0.06;
     }
-    [data-theme="dark"] {
-      --bg: #1b1b1a;
-      --fg: #cfcdc6;
-      --muted: #8f8c84;
-      --border: #cfcdc6;
-      --line: #3a3935;
-      --code-bg: #262624;
-      --hover: #7fa7ff;      /* lighter blue, readable on dark */
+    [data-theme="dark"] {     /* inverted e-reader mode: same four steps, flipped */
+      --bg: #1f1f1f;
+      --fg: #e9e8e4;
+      --muted: #9a9995;
+      --line: #3a3a38;
+      --hover: #8fa8d8;
+      --grain-opacity: 0.04;
+    }
+    /* paper grain: faint static noise so the background reads as matte, not lit */
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 9999;
+      opacity: var(--grain-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
     .top-bar { display: flex; align-items: center; justify-content: space-between; max-width: 760px; margin: 1rem auto; }
     .top-bar .home-link { margin: 0; }
