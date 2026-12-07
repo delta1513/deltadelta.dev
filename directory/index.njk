@@ -204,14 +204,22 @@ permalink: /index.html
 
   <script>
     var toggle = document.getElementById('toggle');
+    /* deliberately broad: also matches Chromium, which only costs it a few
+       cheap extra layouts on collapse */
+    var isWebKit = /AppleWebKit/.test(navigator.userAgent);
     toggle.addEventListener('click', function () {
       var expand = toggle.getAttribute('data-expanded') !== 'true';
       /* collapse children before parents (reverse document order): WebKit
          skips layout inside a closed <details>, so a folder closed after its
-         parent keeps its stale expanded height when the parent reopens */
+         parent keeps its stale expanded height when the parent reopens.
+         WebKit only lays out once after the script, so reading offsetHeight
+         forces a layout after each close for the ordering to take effect */
       var folders = Array.from(document.querySelectorAll('#tree details.folder'));
       if (!expand) folders.reverse();
-      folders.forEach(function (d) { d.open = expand; });
+      folders.forEach(function (d) {
+        d.open = expand;
+        if (isWebKit && !expand) void d.offsetHeight;
+      });
       toggle.setAttribute('data-expanded', String(expand));
       toggle.setAttribute('aria-label', expand ? 'collapse all' : 'expand all');
       toggle.title = expand ? 'collapse all' : 'expand all';
