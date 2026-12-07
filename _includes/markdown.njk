@@ -123,6 +123,12 @@
     }
     .toc summary::-webkit-details-marker { display: none; }
     .toc a { color: var(--fg); }
+    /* hover: same blue + underline as the directory tree */
+    .toc a:hover,
+    .toc summary:hover { color: var(--hover); text-decoration: underline; }
+
+    /* keyboard focus: a single clean box (no browser double ring) */
+    :focus-visible { outline: 2px solid var(--hover); outline-offset: 0; }
     .toc summary svg { width: 0.6em; height: 0.6em; position: relative; top: -0.1em; }
     .toc[open] summary svg { transform: rotate(90deg); }
     /* tree pipes, same construction as the directory homepage */
