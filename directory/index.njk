@@ -23,13 +23,34 @@ permalink: /index.html
   <title>{{ title }}</title>
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+  <script>
+    /* apply saved theme before paint to avoid a flash */
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+  </script>
   <style>
+    /* e-reader palette, shared with _includes/markdown.njk:
+       four greys (paper, light, mid, ink) + one blue */
     :root {
-      --bg: #fbfbf9;          /* near-white */
-      --fg: #4a4a48;          /* de-saturated black/grey */
-      --border: #e3e0d6;      /* subtle border, just darker than the background */
-      --line: #bcb8ad;        /* tree guide lines */
-      --hover: #0000ee;       /* traditional hyperlink blue */
+      --bg: #e9e8e4;          /* paper */
+      --fg: #1f1f1f;          /* ink: text, window borders */
+      --border: var(--fg);
+      --line: #6e6d69;        /* mid: tree guide lines */
+      --hover: #1a4fc4;       /* ink-blue links */
+      --press: #cfceca;       /* light: button hover */
+      --grain-opacity: 0.06;
+    }
+    [data-theme="dark"] {
+      --bg: #1f1f1f;
+      --fg: #e9e8e4;
+      --line: #9a9995;
+      --hover: #8db4ff;
+      --press: #3a3a38;
+      --grain-opacity: 0.04;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 9999;
+      opacity: var(--grain-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
     * { box-sizing: border-box; }
     body {
@@ -39,7 +60,7 @@ permalink: /index.html
       font-size: 15px;
       line-height: 1.6;
       margin: 0;
-      padding: 0;            /* borders sit flush against the browser window */
+      padding: 1rem;         /* gap between the window and the viewport edge */
       min-height: 100vh;
       display: flex;
       flex-direction: column;
@@ -51,18 +72,25 @@ permalink: /index.html
       border: 2px solid var(--border);
       border-bottom: none;
       padding: 0.25rem;
-      text-align: right;     /* right-align the toggle */
+      display: flex;
+      justify-content: space-between;   /* expand/collapse left, theme right */
+      align-items: center;
     }
-    #toggle {
+    .toolbar button {
       display: inline-flex;
       align-items: center;
       background: transparent;
       border: none;
-      padding: 0.1rem 0.25rem;
+      color: var(--fg);
+      padding: 0.15rem;
       cursor: pointer;
     }
-    #toggle img { display: block; width: 16px; height: 16px; }
-    #toggle:hover { background: rgba(0, 0, 0, 0.06); }
+    .toolbar button:hover { background: var(--press); }
+    .toolbar svg { display: block; width: 18px; height: 18px; }
+    #toggle .minus, #toggle[data-expanded="true"] .plus { display: none; }
+    #toggle[data-expanded="true"] .minus { display: inline; }
+    .theme-toggle .moon, [data-theme="dark"] .theme-toggle .sun { display: none; }
+    [data-theme="dark"] .theme-toggle .moon { display: inline; }
 
     .window {
       border: 2px solid var(--border);
@@ -139,7 +167,25 @@ permalink: /index.html
 </head>
 <body>
   <div class="toolbar">
-    <button type="button" id="toggle" data-expanded="false" title="expand all"><img id="toggle-icon" src="/directory/icons/expand.png" alt="expand all"></button>
+    <button type="button" id="toggle" data-expanded="false" title="expand all" aria-label="expand all">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="4"/>
+        <path class="plus" d="M12 8v8M8 12h8"/>
+        <path class="minus" d="M8 12h8"/>
+      </svg>
+    </button>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"
+      onclick="var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; localStorage.setItem('theme', t);">
+      <svg class="sun" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.6" stroke="none"/>
+        <g stroke-width="2.6">
+          <path d="M12 2.6v1.6M12 19.8v1.6M2.6 12h1.6M19.8 12h1.6M5.4 5.4l1.1 1.1M17.5 17.5l1.1 1.1M5.4 18.6l1.1-1.1M17.5 6.5l1.1-1.1"/>
+        </g>
+      </svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+        <path d="M19.6 14.6A7.8 7.8 0 0 1 9.4 4.4a8 8 0 1 0 10.2 10.2z"/>
+      </svg>
+    </button>
   </div>
 
   <div class="window" id="tree">
@@ -148,13 +194,11 @@ permalink: /index.html
 
   <script>
     var toggle = document.getElementById('toggle');
-    var toggleIcon = document.getElementById('toggle-icon');
     toggle.addEventListener('click', function () {
       var expand = toggle.getAttribute('data-expanded') !== 'true';
       document.querySelectorAll('#tree details.folder').forEach(function (d) { d.open = expand; });
       toggle.setAttribute('data-expanded', String(expand));
-      toggleIcon.src = expand ? '/directory/icons/collapse.png' : '/directory/icons/expand.png';
-      toggleIcon.alt = expand ? 'collapse all' : 'expand all';
+      toggle.setAttribute('aria-label', expand ? 'collapse all' : 'expand all');
       toggle.title = expand ? 'collapse all' : 'expand all';
     });
   </script>
