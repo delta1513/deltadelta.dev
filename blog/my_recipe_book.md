@@ -1,6 +1,7 @@
 ---
 title: My recipe book
 description: My personal cooking tips and recipes.
+toc: true
 layout: markdown.njk
 date: 2026-08-13
 ---

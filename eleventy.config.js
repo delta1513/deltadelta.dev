@@ -4,6 +4,26 @@ module.exports = function (eleventyConfig) {
     return new Date(date).toLocaleDateString('en-AU', { year: 'numeric', month: 'long' });
   });
 
+  // Build a nested contents list from a post's rendered headings (used when
+  // front matter sets `toc: true`). Relies on the ids added by heading_ids.
+  eleventyConfig.addFilter("toc", function (html) {
+    const re = /<h([1-6])[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g;
+    const root = { level: 0, kids: [] };
+    const stack = [root];
+    for (const [, lvl, id, inner] of html.matchAll(re)) {
+      const span = inner.match(/<span class="heading-text">([\s\S]*?)<\/span>/);
+      const text = (span ? span[1] : inner).replace(/<[^>]+>/g, "").trim();
+      const node = { level: +lvl, id, text, kids: [] };
+      while (stack.length > 1 && stack[stack.length - 1].level >= node.level) stack.pop();
+      stack[stack.length - 1].kids.push(node);
+      stack.push(node);
+    }
+    const render = (kids) => kids.length
+      ? `<ul>${kids.map((k) => `<li><a href="#${k.id}">${k.text}</a>${render(k.kids)}</li>`).join("")}</ul>`
+      : "";
+    return render(root.kids);
+  });
+
   // Give every markdown heading an id (e.g. "Melting butter" -> #melting-butter)
   // so posts can link to their own sections.
   eleventyConfig.amendLibrary("md", (md) => {
