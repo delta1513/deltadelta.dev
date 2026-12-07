@@ -17,6 +17,14 @@ module.exports = function (eleventyConfig) {
         while (used.has(id)) id = `${base}-${n++}`;
         used.add(id);
         t.attrSet("id", id);
+
+        // Wrap the heading in a self-link ending in a pilcrow. Skipped when the
+        // heading already holds a link, since links can't nest.
+        const inline = state.tokens[i + 1];
+        if (inline.children.some((c) => c.type === "link_open")) return;
+        const html = (content) => Object.assign(new state.Token("html_inline", "", 0), { content });
+        inline.children.unshift(html(`<a class="heading-anchor" href="#${id}"><span class="heading-text">`));
+        inline.children.push(html(`</span><span class="pilcrow" aria-hidden="true">¶</span></a>`));
       });
     });
   });
