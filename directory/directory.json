@@ -1337,6 +1337,12 @@
                 "href": "https://www.openculture.com/"
               },
               {
+                "name": "openstax",
+                "tooltip": "Free, peer-reviewed college and high school textbooks",
+                "node_type": "hyperlink",
+                "href": "https://openstax.org/"
+              },
+              {
                 "name": "xss_game",
                 "tooltip": "Google's interactive game for learning to find and exploit XSS vulnerabilities",
                 "node_type": "hyperlink",
