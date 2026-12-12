@@ -1205,6 +1205,12 @@
                 "tooltip": "Cable TV, but weirder",
                 "node_type": "hyperlink",
                 "href": "https://spelunkr.tv/"
+              },
+              {
+                "name": "pet_the_cat",
+                "tooltip": "A cat-petting simulator: stroke the cat and watch it react",
+                "node_type": "hyperlink",
+                "href": "https://pet-the-cat.pages.dev/"
               }
             ]
           },
