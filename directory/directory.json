@@ -1808,19 +1808,6 @@
                     "node_type": "folder",
                     "nodes": [
                       {
-                        "name": "transportation",
-                        "tooltip": "",
-                        "node_type": "folder",
-                        "nodes": [
-                          {
-                            "name": "drivebc",
-                            "tooltip": "Official BC road conditions, highway cameras, incidents and closures",
-                            "node_type": "hyperlink",
-                            "href": "https://www.drivebc.ca/"
-                          }
-                        ]
-                      },
-                      {
                         "name": "victoria",
                         "tooltip": "",
                         "node_type": "folder",
