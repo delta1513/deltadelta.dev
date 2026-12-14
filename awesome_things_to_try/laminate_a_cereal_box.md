@@ -5,7 +5,7 @@ layout: markdown.njk
 date: 2026-12-14
 ---
 
-I found a bunch of bespoke jewellery in a gift shop ad the [Raptor Center](https://the-raptors.com/) in Duncan, BC. The make of it was a bit odd, so it caught my eye. Here's the plaque that was sent by the maker:
+I found a bunch of bespoke jewellery in a gift shop at the [Raptor Center](https://the-raptors.com/) in Duncan, BC. The make of it was a bit odd, so it caught my eye. Here's the plaque that was sent by the maker:
 
 ![](/media/jabebo_magnet_front.jpg)
 
