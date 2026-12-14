@@ -1881,6 +1881,12 @@
                                 "tooltip": "A mobile coffee cart and caterer serving espresso and specialty drinks around Victoria, including the Moss St Farmers Market",
                                 "node_type": "hyperlink",
                                 "href": "https://agcoffee.ca/"
+                              },
+                              {
+                                "name": "the_rolling_barrel",
+                                "tooltip": "A pedal-powered party bike for pub crawls, city tours and private group rides in downtown Victoria",
+                                "node_type": "hyperlink",
+                                "href": "https://www.therollingbarrel.ca/"
                               }
                             ]
                           }
