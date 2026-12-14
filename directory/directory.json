@@ -1793,8 +1793,8 @@
             ]
           },
           {
-            "name": "real_places",
-            "tooltip": "Physical places worth visiting, organised by country, state and region",
+            "name": "the_world_through_links",
+            "tooltip": "Places to go, and tools for your journey",
             "node_type": "folder",
             "nodes": [
               {
@@ -1808,15 +1808,35 @@
                     "node_type": "folder",
                     "nodes": [
                       {
-                        "name": "victoria",
+                        "name": "places_to_go",
                         "tooltip": "",
                         "node_type": "folder",
                         "nodes": [
                           {
-                            "name": "ag_coffee",
-                            "tooltip": "A mobile coffee cart and caterer serving espresso and specialty drinks around Victoria, including the Moss St Farmers Market",
+                            "name": "victoria",
+                            "tooltip": "",
+                            "node_type": "folder",
+                            "nodes": [
+                              {
+                                "name": "ag_coffee",
+                                "tooltip": "A mobile coffee cart and caterer serving espresso and specialty drinks around Victoria, including the Moss St Farmers Market",
+                                "node_type": "hyperlink",
+                                "href": "https://agcoffee.ca/"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "information",
+                        "tooltip": "",
+                        "node_type": "folder",
+                        "nodes": [
+                          {
+                            "name": "road_conditions",
+                            "tooltip": "",
                             "node_type": "hyperlink",
-                            "href": "https://agcoffee.ca/"
+                            "href": "https://www.drivebc.ca/"
                           }
                         ]
                       }
