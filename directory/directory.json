@@ -1909,6 +1909,12 @@
                 "tooltip": "A sturdy tote bag made from old clothes",
                 "node_type": "file",
                 "href": "/awesome_things_to_try/make_a_bag_from_old_clothes/"
+              },
+              {
+                "name": "jabebo_cereal_box_crafts",
+                "tooltip": "Handmade pins, earrings and magnets made from recycled cereal boxes",
+                "node_type": "file",
+                "href": "/awesome_things_to_try/jabebo_cereal_box_crafts/"
               }
             ]
           },
