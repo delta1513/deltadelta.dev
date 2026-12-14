@@ -610,6 +610,19 @@
                     ]
                   },
                   {
+                    "name": "seo",
+                    "tooltip": "Search engine optimisation",
+                    "node_type": "folder",
+                    "nodes": [
+                      {
+                        "name": "indexnow",
+                        "tooltip": "Open protocol for instantly telling participating search engines when site content has been added, updated or deleted",
+                        "node_type": "hyperlink",
+                        "href": "https://www.indexnow.org/"
+                      }
+                    ]
+                  },
+                  {
                     "name": "endoflife_date",
                     "tooltip": "Learn when major software frameworks reach end of life",
                     "node_type": "hyperlink",
