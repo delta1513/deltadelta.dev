@@ -1798,6 +1798,52 @@
             "node_type": "folder",
             "nodes": [
               {
+                "name": "australia",
+                "tooltip": "",
+                "node_type": "folder",
+                "nodes": [
+                  {
+                    "name": "nsw",
+                    "tooltip": "",
+                    "node_type": "folder",
+                    "nodes": [
+                      {
+                        "name": "information",
+                        "tooltip": "",
+                        "node_type": "folder",
+                        "nodes": [
+                          {
+                            "name": "traffic_conditions",
+                            "tooltip": "Official live traffic conditions, website and app, no ads",
+                            "node_type": "hyperlink",
+                            "href": "https://www.livetraffic.com/"
+                          },
+                          {
+                            "name": "fuel_prices",
+                            "tooltip": "Government-managed fuel price website and app, no ads",
+                            "node_type": "hyperlink",
+                            "href": "https://www.fuelcheck.nsw.gov.au/app"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "information",
+                    "tooltip": "",
+                    "node_type": "folder",
+                    "nodes": [
+                      {
+                        "name": "weather",
+                        "tooltip": "Weather information and app provided by the federal meteorological body, no ads.",
+                        "node_type": "hyperlink",
+                        "href": "https://www.bom.gov.au/bom-weather-app"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "canada",
                 "tooltip": "",
                 "node_type": "folder",
