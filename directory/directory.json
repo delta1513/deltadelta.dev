@@ -1911,10 +1911,10 @@
                 "href": "/awesome_things_to_try/make_a_bag_from_old_clothes/"
               },
               {
-                "name": "jabebo_cereal_box_crafts",
-                "tooltip": "Handmade pins, earrings and magnets made from recycled cereal boxes",
+                "name": "laminate_a_cereal_box",
+                "tooltip": "Make art by laminating old cereal boxes",
                 "node_type": "file",
-                "href": "/awesome_things_to_try/jabebo_cereal_box_crafts/"
+                "href": "/awesome_things_to_try/laminate_a_cereal_box/"
               }
             ]
           },
