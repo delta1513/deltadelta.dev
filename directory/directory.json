@@ -543,6 +543,12 @@
                         "tooltip": "Evaluation frameworks, tools, and observability into LLM and Classifier behaviours in your development environment before you ship",
                         "node_type": "hyperlink",
                         "href": "https://mlflow.org/"
+                      },
+                      {
+                        "name": "asd_ste100",
+                        "tooltip": "I use this for writing AGENTS.md files and also making output personally readable.",
+                        "node_type": "hyperlink",
+                        "href": "https://www.asd-ste100.org/"
                       }
                     ]
                   },
