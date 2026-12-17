@@ -1230,6 +1230,12 @@
                 "tooltip": "A cat-petting simulator: stroke the cat and watch it react",
                 "node_type": "hyperlink",
                 "href": "https://pet-the-cat.pages.dev/"
+              },
+              {
+                "name": "undertone",
+                "tooltip": "Send encrypted texts between nearby phones and laptops using sound, with no app install or Bluetooth needed",
+                "node_type": "hyperlink",
+                "href": "https://sparkyniner.github.io/undertone/"
               }
             ]
           },
