@@ -896,6 +896,12 @@
                 "tooltip": "EFF's test of how well your browser protects you from tracking and fingerprinting",
                 "node_type": "hyperlink",
                 "href": "https://coveryourtracks.eff.org/"
+              },
+              {
+                "name": "have_i_been_pwned",
+                "tooltip": "Check whether your email address has appeared in a known data breach, and get alerts about future ones",
+                "node_type": "hyperlink",
+                "href": "https://haveibeenpwned.com/"
               }
             ]
           },
