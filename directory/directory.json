@@ -1625,7 +1625,7 @@
                   },
                   {
                     "name": "long_live_annas_archive",
-                    "tooltip": "A post in defence of Anna's Archive",
+                    "tooltip": "",
                     "node_type": "hyperlink",
                     "href": "https://murugappan.com/long-live-annas-archive/"
                   },
