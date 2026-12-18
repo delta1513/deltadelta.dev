@@ -1624,6 +1624,12 @@
                     ]
                   },
                   {
+                    "name": "long_live_annas_archive",
+                    "tooltip": "A post in defence of Anna's Archive",
+                    "node_type": "hyperlink",
+                    "href": "https://murugappan.com/long-live-annas-archive/"
+                  },
+                  {
                     "name": "writing_by_hand",
                     "tooltip": "The benefits of handwriting, and some tips on how to get started with it.",
                     "node_type": "hyperlink",
