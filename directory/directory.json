@@ -1242,6 +1242,12 @@
                 "tooltip": "Send encrypted texts between nearby phones and laptops using sound, with no app install or Bluetooth needed",
                 "node_type": "hyperlink",
                 "href": "https://sparkyniner.github.io/undertone/"
+              },
+              {
+                "name": "meet_hn",
+                "tooltip": "Find and meet Hacker News community members in your city on a map",
+                "node_type": "hyperlink",
+                "href": "https://meet.hn/"
               }
             ]
           },
