@@ -1640,6 +1640,12 @@
                     "tooltip": "The benefits of handwriting, and some tips on how to get started with it.",
                     "node_type": "hyperlink",
                     "href": "https://nealstephenson.substack.com/p/writing-by-hand-is-good-for-your"
+                  },
+                  {
+                    "name": "how_adhd_feels",
+                    "tooltip": "An interactive graphic from The Straits Times on what living with ADHD feels like",
+                    "node_type": "hyperlink",
+                    "href": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
                   }
                 ]
               },
