@@ -874,12 +874,6 @@
                 "href": "https://www.virustotal.com/gui/home/upload"
               },
               {
-                "name": "desmos",
-                "tooltip": "Mathematical graphing calculator",
-                "node_type": "hyperlink",
-                "href": "https://www.desmos.com/"
-              },
-              {
                 "name": "txtify",
                 "tooltip": "Turn web pages into raw text",
                 "node_type": "hyperlink",
@@ -1348,6 +1342,12 @@
                 "tooltip": "Free K-12 STEM textbooks, practice, and learning materials",
                 "node_type": "hyperlink",
                 "href": "https://www.ck12.org/"
+              },
+              {
+                "name": "desmos",
+                "tooltip": "Mathematical graphing calculator",
+                "node_type": "hyperlink",
+                "href": "https://www.desmos.com/"
               },
               {
                 "name": "drag_and_drop_math",
