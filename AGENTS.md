@@ -84,6 +84,16 @@ display order. No template changes are needed to add/move/remove entries.
 
 Node ordering within a folder: All folders should be at the top and all other sibling nodes should be below all folders (like how a modern file explorer works)
 
+### Blog link naming and order
+
+Every blog post link under `my_stuff > blog` (in all its subfolders) is named
+`YYYY_MM_<slug>`, e.g. `2026_12_my_post`, and posts are ordered newest to oldest within
+their folder (folders still come first). The date comes from the post's frontmatter
+`date`; if it has none, use the date the file was last committed
+(`git log -1 --format=%as -- <file>`). Non-post nodes in a blog folder (e.g. external
+links) have no date and go after the posts. Apply this to any new or moved blog post.
+Retired posts are moved to `archive/` (not built or served) and their directory links removed.
+
 ## awesome_things_to_try
 
 A top-level folder in the directory (placed before `webring`, outside `web_directory`)

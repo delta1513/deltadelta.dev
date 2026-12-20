@@ -19,68 +19,55 @@
                 "node_type": "folder",
                 "nodes": [
                   {
-                    "name": "linux",
-                    "tooltip": "My woes with linux",
-                    "node_type": "folder",
-                    "nodes": [
-                      {
-                        "name": "linux_001",
-                        "tooltip": "A firmware crash?",
-                        "node_type": "file",
-                        "href": "/blog/linux_1/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "good_enough",
+                    "name": "2026_11_good_enough",
                     "tooltip": "A tale of building an admin panel solo, from scratch, in a medium-sized org",
                     "node_type": "file",
                     "href": "/blog/good_enough/"
                   },
                   {
-                    "name": "unintentional_design",
+                    "name": "2026_08_unintentional_design",
                     "tooltip": "A scourge that is more evident than ever in everything we interact with",
                     "node_type": "file",
                     "href": "/blog/unintentional_design/"
                   },
                   {
-                    "name": "the_art_of_deployment",
+                    "name": "2026_08_the_art_of_deployment",
                     "tooltip": "(Mostly) everything that I know about deploying software",
                     "node_type": "file",
                     "href": "/blog/the_art_of_deployment/"
                   },
                   {
-                    "name": "the_journey_to_zero_maintenance",
+                    "name": "2026_06_the_journey_to_zero_maintenance",
                     "tooltip": "A blog article about a system that I ran for about 8 years",
                     "node_type": "file",
                     "href": "/blog/the_journey_to_zero_maintenance/"
                   },
                   {
-                    "name": "software_sophistry",
+                    "name": "2026_05_software_sophistry",
                     "tooltip": "Aphorisms on developing commercial software",
                     "node_type": "file",
                     "href": "/blog/software-sophistry/"
                   },
                   {
-                    "name": "disposable_code",
+                    "name": "2025_12_disposable_code",
                     "tooltip": "How AI is enabling more creative work in software engineering",
                     "node_type": "file",
                     "href": "/blog/disposable_code/"
                   },
                   {
-                    "name": "how_i_use_ai",
+                    "name": "2025_12_how_i_use_ai",
                     "tooltip": "How I work with AI, as a series of personas",
                     "node_type": "file",
                     "href": "/blog/how_i_use_ai/"
                   },
                   {
-                    "name": "incident_lambda_memory_pressure",
+                    "name": "2025_11_incident_lambda_memory_pressure",
                     "tooltip": "A deep-dive into an exceptionally mysterious incident",
                     "node_type": "file",
                     "href": "/blog/incident_lambda_memory_pressure/"
                   },
                   {
-                    "name": "aws_imdsv2_migration_guide",
+                    "name": "2025_03_aws_imdsv2_migration_guide",
                     "tooltip": "Dead simple IMDSv1 to IMDSv2 migration guide",
                     "node_type": "file",
                     "href": "/blog/aws_imdsv2_migration_guide/"
@@ -93,25 +80,25 @@
                 "node_type": "folder",
                 "nodes": [
                   {
-                    "name": "my_recipe_book",
+                    "name": "2026_08_my_recipe_book",
                     "tooltip": "A collection of recipes and cooking tips I like",
                     "node_type": "file",
                     "href": "/blog/my_recipe_book/"
                   },
                   {
-                    "name": "capturing_photographs",
+                    "name": "2026_03_capturing_photographs",
                     "tooltip": "My philosophy on the importance of photography",
                     "node_type": "file",
                     "href": "/blog/capturing_photographs/"
                   },
                   {
-                    "name": "south_korea",
+                    "name": "2025_11_south_korea",
                     "tooltip": "A small note on my travels to Korea",
                     "node_type": "file",
                     "href": "/blog/south_korea/"
                   },
                   {
-                    "name": "rock_climbing",
+                    "name": "2025_05_rock_climbing",
                     "tooltip": "My take on the sport and a short starter guide",
                     "node_type": "file",
                     "href": "/blog/rock_climbing/"
@@ -124,13 +111,13 @@
                 "node_type": "folder",
                 "nodes": [
                   {
-                    "name": "un_natured",
+                    "name": "2026_02_un_natured",
                     "tooltip": "Un-natured — 2026",
                     "node_type": "file",
                     "href": "/blog/writing_un-natured/"
                   },
                   {
-                    "name": "timberwolf",
+                    "name": "2025_11_timberwolf",
                     "tooltip": "Timberwolf — 2017",
                     "node_type": "file",
                     "href": "/blog/writing_timberwolf/"
@@ -143,28 +130,28 @@
                 "node_type": "folder",
                 "nodes": [
                   {
-                    "name": "photography",
+                    "name": "2026_01_photography",
                     "tooltip": "Photographs I've captured and think are worth sharing",
                     "node_type": "file",
                     "href": "/blog/art_photography/"
+                  },
+                  {
+                    "name": "2026_01_turbulent_flow",
+                    "tooltip": "Images surrounding the phenomena of turbulent flow",
+                    "node_type": "file",
+                    "href": "/blog/art_turbulent_flow/"
+                  },
+                  {
+                    "name": "2026_01_cellular_automata",
+                    "tooltip": "Random cellular automata I've experimented with",
+                    "node_type": "file",
+                    "href": "/blog/art_cellular_automata/"
                   },
                   {
                     "name": "gymkhana_and_motorsports",
                     "tooltip": "My YouTube channel with all my motorsports footage",
                     "node_type": "hyperlink",
                     "href": "https://www.youtube.com/@delta_1512"
-                  },
-                  {
-                    "name": "turbulent_flow",
-                    "tooltip": "Images surrounding the phenomena of turbulent flow",
-                    "node_type": "file",
-                    "href": "/blog/art_turbulent_flow/"
-                  },
-                  {
-                    "name": "cellular_automata",
-                    "tooltip": "Random cellular automata I've experimented with",
-                    "node_type": "file",
-                    "href": "/blog/art_cellular_automata/"
                   }
                 ]
               }
