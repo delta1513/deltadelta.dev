@@ -169,6 +169,12 @@
                 "href": "https://emoji.deltadelta.dev/"
               },
               {
+                "name": "receipter",
+                "tooltip": "Offline-first, private receipt tracker with on-device OCR search",
+                "node_type": "hyperlink",
+                "href": "https://receipter.deltadelta.dev/"
+              },
+              {
                 "name": "wastebin",
                 "tooltip": "Self-hosted pastebin",
                 "node_type": "hyperlink",
