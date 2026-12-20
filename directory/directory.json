@@ -843,6 +843,25 @@
                 ]
               },
               {
+                "name": "privacy",
+                "tooltip": "Check your exposure to tracking and data breaches",
+                "node_type": "folder",
+                "nodes": [
+                  {
+                    "name": "cover_your_tracks",
+                    "tooltip": "EFF's test of how well your browser protects you from tracking and fingerprinting",
+                    "node_type": "hyperlink",
+                    "href": "https://coveryourtracks.eff.org/"
+                  },
+                  {
+                    "name": "have_i_been_pwned",
+                    "tooltip": "Check whether your email address has appeared in a known data breach, and get alerts about future ones",
+                    "node_type": "hyperlink",
+                    "href": "https://haveibeenpwned.com/"
+                  }
+                ]
+              },
+              {
                 "name": "email2sms",
                 "tooltip": "Learn how to send SMS via email",
                 "node_type": "hyperlink",
@@ -877,24 +896,6 @@
                 "tooltip": "Boot any OS without having to re-flash your drive",
                 "node_type": "hyperlink",
                 "href": "https://www.ventoy.net/en/index.html"
-              },
-              {
-                "name": "lexilogos",
-                "tooltip": "Latin Keyboard",
-                "node_type": "hyperlink",
-                "href": "https://www.lexilogos.com/keyboard/latin.htm"
-              },
-              {
-                "name": "cover_your_tracks",
-                "tooltip": "EFF's test of how well your browser protects you from tracking and fingerprinting",
-                "node_type": "hyperlink",
-                "href": "https://coveryourtracks.eff.org/"
-              },
-              {
-                "name": "have_i_been_pwned",
-                "tooltip": "Check whether your email address has appeared in a known data breach, and get alerts about future ones",
-                "node_type": "hyperlink",
-                "href": "https://haveibeenpwned.com/"
               }
             ]
           },
