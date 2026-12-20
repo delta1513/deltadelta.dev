@@ -122,7 +122,6 @@ Cloudflare docs are available as markdown — append `index.md` to any docs URL,
 
 - This is a one-man repo, so pushing to main is fine.
 - When pushing changes, only git-add the changes that are relevant to what you have done.
-- Never commit `dist/` or `node_modules/`.
 - Never rewrite published history.
 
 ## Preferences
