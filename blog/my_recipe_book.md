@@ -109,7 +109,7 @@ Ingredients:
 - (optional) some dark choc chips
 
 Steps:
-1. Preheat your oven to 180C/350F (fan forced)
+1. Preheat your oven to 180C/350F (convection)
 2. Mix dry ingredients and whisk to ensure they are evenly mixed.
 3. Add wet ingredients and mix using an electric mixer or your manly hands until the mixture is fluffy.
 4. Put into a cake tin and put it in the oven for 30min at least.
@@ -152,7 +152,7 @@ Ingredients:
 - (optional) cinnamon - as a final topping
 
 Steps:
-1. Preheat your oven to 180C/350F (fan forced).
+1. Preheat your oven to 180C/350F (convection).
 2. Skin, and chop the apples into roughly the size of your thumbnail.
 3. Put the water, apples and lemon juice into a pot with high-edges, and set to med-high heat.
 4. When it begins boiling, add the 1/2 cup of sugar and stir until it is all melted.
@@ -214,3 +214,27 @@ Steps:
 13. Once the saucepan is very hot, lay a slice of roti on it, then parsimoniously coat the top of it with butter/oil.
 14. After the bottom starts to brown slightly, flip the slice and cook the other side until it browns in a similar fashion.
 
+
+# Choc-nut Banana Bread
+
+I love buying too many bananas just so that I can make this at the end of the week. It's also really easy to remember, and yields a decadent yet filling treat for yourself!
+
+Ingredients:
+- 3x Overripe bananas
+- 1 Cup of brown sugar
+- 2 Cups of plain flour
+- 1/2 Teaspoon of salt
+- 1/2 Cup of unsalted butter
+- 2 Eggs
+- 1 Teaspoon of baking soda
+- Dark chocolate bits (to taste)
+- Pecans, cashews or walnuts (to taste)
+
+Steps:
+1. Pre-heat the oven to 180C (350F) on the regular setting (not convection)
+2. Mix the flour, salt and baking soda together
+3. In a separate bowl, mix the butter and sugar together
+4. In another separate bowl, mash the banana
+5. After it's fully mashed, pour the banana into the bowl with the sugar, add the eggs, and then mix thoroughly
+6. Pour the wet mixture into the bowl with the flour, add the nuts and chocolate, then begin mixing
+7. Once well-mixed, pour the mixture into a bread tin lined with baking paper and cook in the oven for 60-70min (I like mine a bit gooey)
