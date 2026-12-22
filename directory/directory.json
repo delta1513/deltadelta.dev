@@ -2016,6 +2016,12 @@
             "tooltip": "aurailus.com",
             "node_type": "hyperlink",
             "href": "https://www.aurailus.com/"
+          },
+          {
+            "name": "from_now",
+            "tooltip": "from-now.neocities.org",
+            "node_type": "hyperlink",
+            "href": "https://from-now.neocities.org/"
           }
         ]
       },
