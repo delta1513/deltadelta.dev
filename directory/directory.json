@@ -1242,6 +1242,12 @@
                 "tooltip": "Find and meet Hacker News community members in your city on a map",
                 "node_type": "hyperlink",
                 "href": "https://meet.hn/"
+              },
+              {
+                "name": "historical_tech_tree",
+                "tooltip": "An interactive visualisation of the history of technology",
+                "node_type": "hyperlink",
+                "href": "https://www.historicaltechtree.com/"
               }
             ]
           },
