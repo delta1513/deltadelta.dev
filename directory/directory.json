@@ -1070,6 +1070,12 @@
                     "tooltip": "Awesome list of awesome stuff you can self-host",
                     "node_type": "hyperlink",
                     "href": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+                  },
+                  {
+                    "name": "tinyapps",
+                    "tooltip": "A long-running catalogue of small, well-made software, mostly for Windows",
+                    "node_type": "hyperlink",
+                    "href": "https://tinyapps.org/"
                   }
                 ]
               },
