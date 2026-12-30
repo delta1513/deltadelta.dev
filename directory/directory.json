@@ -163,6 +163,19 @@
             "node_type": "folder",
             "nodes": [
               {
+                "name": "templates",
+                "tooltip": "Starting points for new projects",
+                "node_type": "folder",
+                "nodes": [
+                  {
+                    "name": "agentic_cloudflare_static_site_template",
+                    "tooltip": "A template for an AI agent to clone and deploy a static Next.js site on Cloudflare Workers",
+                    "node_type": "hyperlink",
+                    "href": "https://agentic-cloudflare-static-site-template.deltadelta.workers.dev/"
+                  }
+                ]
+              },
+              {
                 "name": "emoji_picker",
                 "tooltip": "A super simple emoji picker",
                 "node_type": "hyperlink",
