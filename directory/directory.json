@@ -194,12 +194,6 @@
                 "href": "https://wastebin.deltadelta.dev/"
               },
               {
-                "name": "lastfm_wall",
-                "tooltip": "Generate an art wall of your last.fm top albums",
-                "node_type": "hyperlink",
-                "href": "https://lastfmwall.deltadelta.dev/?username=delta1512"
-              },
-              {
                 "name": "video_converter",
                 "tooltip": "No bullshit, in-browser video converter",
                 "node_type": "hyperlink",
