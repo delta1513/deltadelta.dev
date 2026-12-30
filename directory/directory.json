@@ -1360,6 +1360,12 @@
                 "tooltip": "Live global internet traffic, attack and outage trends from Cloudflare",
                 "node_type": "hyperlink",
                 "href": "https://radar.cloudflare.com/"
+              },
+              {
+                "name": "gsmarena",
+                "tooltip": "Phone specs, reviews, comparisons and news",
+                "node_type": "hyperlink",
+                "href": "https://www.gsmarena.com/"
               }
             ]
           },
