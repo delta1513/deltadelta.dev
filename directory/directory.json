@@ -172,6 +172,12 @@
                     "tooltip": "A template for an AI agent to clone and deploy a static Next.js site on Cloudflare Workers",
                     "node_type": "hyperlink",
                     "href": "https://agentic-cloudflare-static-site-template.deltadelta.workers.dev/"
+                  },
+                  {
+                    "name": "agentic_cloudflare_full_stack_site_template",
+                    "tooltip": "A template for an AI agent to clone and deploy a full-stack Next.js app on Cloudflare Workers",
+                    "node_type": "hyperlink",
+                    "href": "https://agentic-cloudflare-full-stack-site-template.deltadelta.workers.dev/"
                   }
                 ]
               },
