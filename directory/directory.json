@@ -216,6 +216,12 @@
                 "tooltip": "A stateless implementation of the classic board game",
                 "node_type": "hyperlink",
                 "href": "https://delta1513.github.io/stateless-reversi/"
+              },
+              {
+                "name": "veras_apps",
+                "tooltip": "Vera's launcher for educational games and favourite sites",
+                "node_type": "hyperlink",
+                "href": "https://vera.deltadelta.dev/"
               }
             ]
           },
