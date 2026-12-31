@@ -567,6 +567,12 @@
                         "tooltip": "Estimate the memory an LLM needs for its weights and KV cache",
                         "node_type": "hyperlink",
                         "href": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+                      },
+                      {
+                        "name": "openai_tokenizer",
+                        "tooltip": "See how text is split into tokens by OpenAI models, with token counts and IDs",
+                        "node_type": "hyperlink",
+                        "href": "https://developers.openai.com/api/docs/tokenizer"
                       }
                     ]
                   },
