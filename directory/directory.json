@@ -2044,6 +2044,19 @@
         ]
       },
       {
+        "name": "shopping",
+        "tooltip": "Places to buy things",
+        "node_type": "folder",
+        "nodes": [
+          {
+            "name": "bookshop",
+            "tooltip": "An online bookstore that financially supports local, independent bookshops",
+            "node_type": "hyperlink",
+            "href": "https://bookshop.org/"
+          }
+        ]
+      },
+      {
         "name": "webring",
         "tooltip": "If you came here via a webring, expand me!",
         "node_type": "folder",
