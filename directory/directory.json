@@ -1989,6 +1989,19 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "shopping",
+            "tooltip": "Places to buy things",
+            "node_type": "folder",
+            "nodes": [
+              {
+                "name": "bookshop",
+                "tooltip": "An online bookstore that financially supports local, independent bookshops",
+                "node_type": "hyperlink",
+                "href": "https://bookshop.org/"
+              }
+            ]
           }
         ]
       },
@@ -2040,19 +2053,6 @@
             "tooltip": "About this collection",
             "node_type": "file",
             "href": "/awesome_things_to_try/what_is_this/"
-          }
-        ]
-      },
-      {
-        "name": "shopping",
-        "tooltip": "Places to buy things",
-        "node_type": "folder",
-        "nodes": [
-          {
-            "name": "bookshop",
-            "tooltip": "An online bookstore that financially supports local, independent bookshops",
-            "node_type": "hyperlink",
-            "href": "https://bookshop.org/"
           }
         ]
       },
