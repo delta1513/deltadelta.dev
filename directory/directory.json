@@ -1689,6 +1689,12 @@
                     "tooltip": "An interactive graphic from The Straits Times on what living with ADHD feels like",
                     "node_type": "hyperlink",
                     "href": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
+                  },
+                  {
+                    "name": "city_wikis",
+                    "tooltip": "A case for city wikis as a way to make the internet fun again",
+                    "node_type": "hyperlink",
+                    "href": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
                   }
                 ]
               },
