@@ -573,6 +573,12 @@
                         "tooltip": "See how text is split into tokens by OpenAI models, with token counts and IDs",
                         "node_type": "hyperlink",
                         "href": "https://developers.openai.com/api/docs/tokenizer"
+                      },
+                      {
+                        "name": "skills_sh",
+                        "tooltip": "Directory of reusable agent skills for AI coding agents, by Vercel",
+                        "node_type": "hyperlink",
+                        "href": "https://www.skills.sh/"
                       }
                     ]
                   },
